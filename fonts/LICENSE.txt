@@ -1,0 +1,7 @@
+Zhi Mang Xing (SIL OFL 1.1)
+  Copyright 2018 The Zhi Mang Xing Project Authors
+  https://github.com/googlefonts/zhimangxing
+
+LXGW WenKai Lite / 霞鹜文楷 轻便版 (SIL OFL 1.1)
+  Derived from FONTWORKS Klee One
+  https://github.com/lxgw/LxgwWenKai-Lite
